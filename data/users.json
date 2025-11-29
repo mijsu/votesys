@@ -1,0 +1,60 @@
+[
+  {
+    "studentId": "admin123",
+    "name": "Admin",
+    "email": "admin123@university.edu",
+    "role": "admin",
+    "passwordHash": "$2b$12$/H5vz8ExFCTuVaC5.Pzoae4aP2Qo8v/18V.MiTTXc2iS4jijpD/8W",
+    "votedElections": {}
+  },
+  {
+    "studentId": "admin2025",
+    "name": "New Admin",
+    "email": "admin2025@university.edu",
+    "role": "admin",
+    "passwordHash": "$2b$12$cAx8chySgHbfUh4mL7T93.i5fP9rN9tLuREqMyDAgamUq78sWTPCq",
+    "votedElections": {}
+  },
+  {
+    "studentId": "22-00376",
+    "name": "Mar James Delimios",
+    "email": "jim@gmail.com",
+    "role": "student",
+    "passwordHash": "$2b$12$Q/jP0YpGCKUPEY6ZlQiTWe9KsPSbP/gDcDDu2Tl/zuBBqSs1MaBL6",
+    "votedElections": {
+      "election_engineering2025": [
+        "pos_representative"
+      ],
+      "election_leadership2025": [
+        "pos_president"
+      ]
+    }
+  },
+  {
+    "studentId": "22-00375",
+    "name": "Banataog",
+    "email": "dong123@gmail.com",
+    "role": "student",
+    "passwordHash": "$2b$12$5P5v49xGQbHgfNUSi5U3FOWLOnx.LHuDGXxV3HuY9kpx2zlsmSJCK",
+    "votedElections": {
+      "election_engineering2025": [
+        "pos_representative"
+      ],
+      "election_leadership2025": [
+        "pos_president"
+      ]
+    }
+  },
+  {
+    "studentId": "22-00370",
+    "name": "Jericho Galace",
+    "email": "jikjok@gmail.com",
+    "role": "student",
+    "passwordHash": "$2b$12$gixYEiOBTodbvn.kSeXVPOP7DPibHtZTC2KS3hS7RHKaa6D2nExii",
+    "votedElections": {
+      "election_engineering2025": [
+        "pos_representative"
+      ]
+    }
+  }
+]
